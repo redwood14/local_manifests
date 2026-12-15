@@ -16,7 +16,7 @@
   <project path="hardware/dolby" name="redwood14/hardware_dolby" remote="redwood" revision="moto/dolby-dolbyvision" clone-depth="1" />
   <project path="hardware/redwood-compat" name="redwood14/hardware_redwood_compat" remote="redwood" revision="17" />
 
-  <!-- Patches -->
+  <!-- Patches
   <project path="device/xiaomi/redwood-patches" name="redwood14/device_xiaomi_redwood-patches" remote="redwood" revision="17" />
-
+  -->
 </manifest>
