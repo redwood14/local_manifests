@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <remote name="redwood" fetch="https://github.com" />
+
+  <!-- Redwood -->
+  <project path="device/xiaomi/redwood" name="redwood14/device_xiaomi_redwood" remote="redwood" revision="17" />
+  <project path="vendor/xiaomi/redwood" name="redwood14/vendor_xiaomi_redwood" remote="redwood" revision="17" clone-depth="1" />
+  <project path="vendor/xiaomi/redwood-miuicamera" name="redwood14/vendor_xiaomi_redwood-miuicamera" remote="redwood" revision="17" clone-depth="1" />
+  <project path="vendor/private/keys" name="redwood14/vendor/private/keys" remote="redwood" revision="17" />
+
+  <!-- 6.18.33-Suvkernel, ACK android17-6.18 + the lahaina platform -->
+  <project path="device/xiaomi/redwood-kernel-6.18" name="redwood14/device_xiaomi_redwood-kernel-6.18" remote="redwood" revision="17" clone-depth="1" />
+
+  <!-- Hardware -->
+  <project path="hardware/xiaomi" name="redwood14/hardware_xiaomi" remote="redwood" revision="17" />
+  <project path="hardware/dolby" name="redwood14/hardware_dolby" remote="redwood" revision="moto/dolby-dolbyvision" clone-depth="1" />
+  <project path="hardware/redwood-compat" name="redwood14/hardware_redwood_compat" remote="redwood" revision="17" />
+
+  <!-- Patches -->
+  <project path="device/xiaomi/redwood-patches" name="redwood14/device_xiaomi_redwood-patches" remote="redwood" revision="17" />
+
+</manifest>
